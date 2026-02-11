@@ -1,0 +1,9 @@
+U001,Spongebob,Computer Science,3.45
+U002,Patrick,Information Technology,3.8
+U003,Squidward,Software Engineering,3.2
+U004,Sandy,Data Science,3.9
+U005,Ben Tennyson,Cyber Security,3.21
+U006,Uncle Max,Artificial Intelligence,3.75
+U007,Vilgax,Game Development,3.4
+U008,Gwen,Computer Engineering,3.6
+U009,Gary,IT,3.1
